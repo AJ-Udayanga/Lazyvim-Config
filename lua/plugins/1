@@ -1,0 +1,7 @@
+{
+  "AJ-Udayanga/nightshift-lobo",  -- if local: use 'dir' instead of GitHub
+  lazy = false,
+  config = function()
+    require("nightshift-lobo").setup()
+  end,
+}
